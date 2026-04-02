@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Shaik Mohammad Sufiyaan — CS Engineering Student, Aspiring Software Developer, AWS Certified." />
+  <meta name="keywords" content="Shaik Mohammad Sufiyaan, Portfolio, Software Developer, Python, AWS, AI Chatbot, MITS" />
+  <meta name="author" content="Shaik Mohammad Sufiyaan" />
+  <title>Shaik Mohammad Sufiyaan | Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Scroll Progress Bar -->
+  <div id="scroll-progress"></div>
+
+  <!-- Background -->
+  <div class="bg-layer" aria-hidden="true">
+    <div class="bg-grid"></div>
+    <div class="bg-blob blob-1"></div>
+    <div class="bg-blob blob-2"></div>
+    <div class="bg-blob blob-3"></div>
+  </div>
+
+  <!-- ═══════════════════════ NAVBAR ═══════════════════════ -->
+  <header id="navbar">
+    <nav class="nav-inner">
+      <a href="#home" class="nav-logo">
+        <span class="logo-icon">&#60;/&#62;</span>
+        <span class="logo-text">SMS</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Certs</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="mailto:23691A31G9@mits.ac.in" class="nav-cta">Hire Me</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+    <div class="mobile-menu" id="mobile-menu">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ═══════════════════════ HERO ═══════════════════════ -->
+    <section id="home" class="hero-section">
+      <div class="hero-content reveal">
+        <div class="hero-status">
+          <span class="status-dot"></span>
+          <span class="status-text">Available for Opportunities</span>
+        </div>
+        <p class="hero-greeting">Hello, World! I'm</p>
+        <h1 class="hero-name">
+          <span class="gradient-text">Shaik</span><br/>Sufiyaan
+        </h1>
+        <div class="hero-typing">
+          <span class="typing-prefix">&#62;</span>
+          <span id="typed-text"></span>
+          <span class="cursor">|</span>
+        </div>
+        <div class="hero-location">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          Madanapalle, Andhra Pradesh, India
+        </div>
+        <div class="hero-btns">
+          <a href="#contact" class="btn-primary">
+            Contact Me
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+          <a href="#" class="btn-outline" download>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download CV
+          </a>
+        </div>
+        <div class="hero-socials">
+          <span class="socials-label">Find me on</span>
+          <div class="socials-divider"></div>
+          <div class="socials-icons">
+            <a href="https://www.linkedin.com/in/shaik-sufiyan52" target="_blank" rel="noreferrer" aria-label="LinkedIn" class="social-icon">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+            <a href="mailto:23691A31G9@mits.ac.in" aria-label="Email" class="social-icon">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </a>
+            <a href="#" aria-label="GitHub" class="social-icon">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero Visual -->
+      <div class="hero-visual reveal reveal-delay-2">
+        <div class="orbit orbit-1">
+          <div class="orbit-dot dot-blue"></div>
+        </div>
+        <div class="orbit orbit-2">
+          <div class="orbit-dot dot-purple"></div>
+        </div>
+        <div class="hero-avatar">
+          <div class="avatar-inner">
+            <span class="avatar-emoji">👨‍💻</span>
+            <div class="cgpa-badge">
+              <span class="cgpa-num">7.46</span>
+              <span class="cgpa-label">CGPA</span>
+            </div>
+          </div>
+        </div>
+        <div class="floating-badge badge-1">🐍 Python</div>
+        <div class="floating-badge badge-2">☁️ AWS</div>
+        <div class="floating-badge badge-3">🤖 NLP</div>
+        <div class="floating-badge badge-4">🗄️ MySQL</div>
+      </div>
+
+      <div class="scroll-indicator">
+        <span>SCROLL</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════ ABOUT ═══════════════════════ -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-label">// 01. about</p>
+          <h2 class="section-title gradient-text">About Me</h2>
+          <div class="section-line"></div>
+          <p class="section-subtitle">A dedicated engineering student with a passion for building intelligent systems and cloud-powered applications.</p>
+        </div>
+        <div class="about-grid">
+          <div class="about-left reveal">
+            <div class="about-avatar-wrap">
+              <div class="about-avatar blob-shape">👨‍💻</div>
+              <div class="about-avatar-badge">✓</div>
+            </div>
+            <div class="info-cards">
+              <div class="info-card glass">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#3b82f6" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                <span class="info-label">Name</span>
+                <span class="info-value">Shaik Mohammad Sufiyaan</span>
+              </div>
+              <div class="info-card glass">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#3b82f6" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+                <span class="info-label">Degree</span>
+                <span class="info-value">B.Tech CSE @ MITS</span>
+              </div>
+              <div class="info-card glass">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#3b82f6" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span class="info-label">Location</span>
+                <span class="info-value">Madanapalle, AP</span>
+              </div>
+              <div class="info-card glass">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#3b82f6" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                <span class="info-label">Languages</span>
+                <span class="info-value">English, Telugu, Urdu</span>
+              </div>
+            </div>
+          </div>
+          <div class="about-right reveal reveal-delay-1">
+            <div class="glass about-bio">
+              <p>I'm a <em class="text-blue">Computer Science Engineering student</em> at Madanapalle Institute of Technology and Science (MITS), with a CGPA of <em class="text-purple">7.46</em>.</p>
+              <p>My technical journey spans <em class="text-blue">Python development</em>, database management, and cloud computing. I recently built an <em class="text-purple">AI Customer Support Chatbot</em> using NLP techniques — combining my love for AI with real-world problem solving.</p>
+              <p>Certified by <em class="text-cyan">AWS Academy</em> in Cloud Foundations, I'm actively exploring opportunities where I can grow as a developer and contribute meaningfully to innovative teams.</p>
+            </div>
+            <div class="hobbies-section">
+              <p class="hobbies-label">Interests &amp; Hobbies</p>
+              <div class="hobbies-list">
+                <span class="hobby-tag glass">📚 Reading</span>
+                <span class="hobby-tag glass">✍️ Writing</span>
+                <span class="hobby-tag glass">🎮 Gaming</span>
+                <span class="hobby-tag glass">✈️ Travelling</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════ SKILLS ═══════════════════════ -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-label">// 02. skills</p>
+          <h2 class="section-title gradient-text">Technical Skills</h2>
+          <div class="section-line"></div>
+          <p class="section-subtitle">Technologies and tools I work with to bring ideas to life.</p>
+        </div>
+        <div class="skills-grid">
+          <!-- Skill Bars -->
+          <div class="glass skills-bars reveal">
+            <p class="skill-bars-label">Proficiency Levels</p>
+            <div class="skill-item">
+              <div class="skill-meta"><span><span class="skill-icon">🐍</span> Python</span><span class="skill-pct" style="color:#3b82f6">80%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-width="80" style="background:linear-gradient(90deg,#3b82f6,#6366f1)"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-meta"><span><span class="skill-icon">⚙️</span> C Language</span><span class="skill-pct" style="color:#8b5cf6">72%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-width="72" style="background:linear-gradient(90deg,#8b5cf6,#a78bfa)"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-meta"><span><span class="skill-icon">🌐</span> HTML &amp; CSS</span><span class="skill-pct" style="color:#06b6d4">85%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-width="85" style="background:linear-gradient(90deg,#06b6d4,#22d3ee)"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-meta"><span><span class="skill-icon">🗄️</span> MySQL</span><span class="skill-pct" style="color:#3b82f6">70%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-width="70" style="background:linear-gradient(90deg,#3b82f6,#6366f1)"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-meta"><span><span class="skill-icon">☁️</span> AWS Cloud</span><span class="skill-pct" style="color:#f59e0b">65%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-width="65" style="background:linear-gradient(90deg,#f59e0b,#fbbf24)"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-meta"><span><span class="skill-icon">🤖</span> NLP / AI</span><span class="skill-pct" style="color:#8b5cf6">60%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-width="60" style="background:linear-gradient(90deg,#8b5cf6,#d946ef)"></div></div>
+            </div>
+          </div>
+
+          <!-- Tech Cards -->
+          <div class="tech-cards">
+            <div class="tech-card glass glass-hover reveal">
+              <div class="tech-icon">💻</div>
+              <p class="tech-label">Languages</p>
+              <div class="tech-tags">
+                <span class="tech-tag">C</span>
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">HTML</span>
+                <span class="tech-tag">CSS</span>
+              </div>
+            </div>
+            <div class="tech-card glass glass-hover reveal reveal-delay-1">
+              <div class="tech-icon">🗄️</div>
+              <p class="tech-label">Database</p>
+              <div class="tech-tags">
+                <span class="tech-tag">MySQL</span>
+              </div>
+            </div>
+            <div class="tech-card glass glass-hover reveal reveal-delay-2">
+              <div class="tech-icon">☁️</div>
+              <p class="tech-label">Cloud</p>
+              <div class="tech-tags">
+                <span class="tech-tag">AWS Academy</span>
+                <span class="tech-tag">Cloud Foundations</span>
+              </div>
+            </div>
+            <div class="tech-card glass glass-hover reveal">
+              <div class="tech-icon">🔬</div>
+              <p class="tech-label">Interests</p>
+              <div class="tech-tags">
+                <span class="tech-tag">OS</span>
+                <span class="tech-tag">Cloud</span>
+                <span class="tech-tag">ML</span>
+              </div>
+            </div>
+            <div class="tech-card glass glass-hover reveal reveal-delay-1">
+              <div class="tech-icon">🛠️</div>
+              <p class="tech-label">OS / Tools</p>
+              <div class="tech-tags">
+                <span class="tech-tag">Windows</span>
+                <span class="tech-tag">VS Code</span>
+              </div>
+            </div>
+            <div class="tech-card glass glass-hover reveal reveal-delay-2">
+              <div class="tech-icon">🌟</div>
+              <p class="tech-label">Soft Skills</p>
+              <div class="tech-tags">
+                <span class="tech-tag">Team Work</span>
+                <span class="tech-tag">Problem Solving</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════ PROJECTS ═══════════════════════ -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-label">// 03. projects</p>
+          <h2 class="section-title gradient-text">Featured Projects</h2>
+          <div class="section-line"></div>
+          <p class="section-subtitle">Real-world applications built with purpose and precision.</p>
+        </div>
+        <div class="projects-grid">
+          <div class="project-card glass glass-hover reveal animated-border" data-project="chatbot">
+            <div class="project-glow"></div>
+            <div class="project-header">
+              <div class="project-icon">🤖</div>
+              <div class="project-meta">
+                <span class="project-duration">⏱ 2 months</span>
+                <span class="project-team">👥 Team of 2</span>
+              </div>
+            </div>
+            <h3 class="project-title">AI Customer Support Chatbot</h3>
+            <p class="project-desc">An intelligent chatbot that handles real-time customer support queries using NLP and machine learning trained on past customer interaction data.</p>
+            <div class="project-tags">
+              <span class="ptag" style="color:#3b82f6;border-color:#3b82f630;background:#3b82f610">Python</span>
+              <span class="ptag" style="color:#8b5cf6;border-color:#8b5cf630;background:#8b5cf610">NLP</span>
+              <span class="ptag" style="color:#06b6d4;border-color:#06b6d430;background:#06b6d410">MySQL</span>
+              <span class="ptag" style="color:#3b82f6;border-color:#3b82f630;background:#3b82f610">AI/ML</span>
+            </div>
+            <button class="project-link" onclick="openModal('chatbot')">
+              View Details
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </button>
+          </div>
+
+          <div class="project-card glass coming-soon reveal reveal-delay-1">
+            <div class="coming-icon">🚀</div>
+            <p class="coming-text">More projects coming soon</p>
+            <p class="coming-sub">Building in progress...</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════ CERTIFICATIONS ═══════════════════════ -->
+    <section id="certifications" class="section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-label">// 04. certifications</p>
+          <h2 class="section-title gradient-text">Certifications</h2>
+          <div class="section-line"></div>
+          <p class="section-subtitle">Industry-recognized credentials validating my expertise.</p>
+        </div>
+        <div class="certs-grid">
+          <div class="cert-card glass glass-hover animated-border reveal">
+            <div class="cert-glow" style="background:radial-gradient(circle, #f59e0b15 0%, transparent 70%)"></div>
+            <div class="cert-top">
+              <div class="cert-badge">
+                <span class="cert-badge-icon">☁️</span>
+                <span class="cert-badge-text">AWS</span>
+              </div>
+              <div class="cert-verified">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#4ade80" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>VERIFIED</span>
+              </div>
+            </div>
+            <h3 class="cert-name">AWS Academy Graduate</h3>
+            <p class="cert-sub">Cloud Foundations</p>
+            <p class="cert-issuer">Amazon Web Services (AWS) · 2024</p>
+            <div class="cert-skills">
+              <div class="cert-skill"><span class="cert-dot"></span>Cloud Concepts</div>
+              <div class="cert-skill"><span class="cert-dot"></span>AWS Core Services</div>
+              <div class="cert-skill"><span class="cert-dot"></span>Security &amp; Compliance</div>
+              <div class="cert-skill"><span class="cert-dot"></span>Pricing &amp; Support</div>
+            </div>
+            <a href="#" class="cert-link">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              View Credential
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════ ACHIEVEMENTS ═══════════════════════ -->
+    <section id="achievements" class="section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-label">// 05. achievements</p>
+          <h2 class="section-title gradient-text">Achievements</h2>
+          <div class="section-line"></div>
+          <p class="section-subtitle">Milestones that mark my journey of growth and excellence.</p>
+        </div>
+        <div class="timeline">
+          <!-- line -->
+          <div class="timeline-line"></div>
+
+          <div class="timeline-item reveal">
+            <div class="tl-node" style="background:#f59e0b18;border-color:#f59e0b40;box-shadow:0 0 16px #f59e0b20">☁️</div>
+            <div class="tl-content glass glass-hover">
+              <div class="tl-top">
+                <span class="tl-type" style="color:#f59e0b;background:#f59e0b12;border-color:#f59e0b25">Certification</span>
+                <span class="tl-year">2024</span>
+              </div>
+              <h3 class="tl-title">AWS Academy Graduate</h3>
+              <p class="tl-desc">Completed AWS Academy Cloud Foundations, gaining expertise in core AWS services and cloud architecture principles.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal reveal-delay-1">
+            <div class="tl-node" style="background:#8b5cf618;border-color:#8b5cf640;box-shadow:0 0 16px #8b5cf620">🤖</div>
+            <div class="tl-content glass glass-hover">
+              <div class="tl-top">
+                <span class="tl-type" style="color:#8b5cf6;background:#8b5cf612;border-color:#8b5cf625">Project</span>
+                <span class="tl-year">2023</span>
+              </div>
+              <h3 class="tl-title">AI Chatbot Development</h3>
+              <p class="tl-desc">Co-built a production-ready AI Customer Support Chatbot using Python and NLP as part of a 2-person engineering team.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal reveal-delay-2">
+            <div class="tl-node" style="background:#3b82f618;border-color:#3b82f640;box-shadow:0 0 16px #3b82f620">✍️</div>
+            <div class="tl-content glass glass-hover">
+              <div class="tl-top">
+                <span class="tl-type" style="color:#3b82f6;background:#3b82f612;border-color:#3b82f625">Academic</span>
+                <span class="tl-year">2019</span>
+              </div>
+              <h3 class="tl-title">3rd Place — District Level Essay Writing</h3>
+              <p class="tl-desc">Secured 3rd position in a competitive district-level essay writing competition, demonstrating analytical writing and communication skills.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="tl-node" style="background:#f59e0b18;border-color:#f59e0b40;box-shadow:0 0 16px #f59e0b20">🥇</div>
+            <div class="tl-content glass glass-hover">
+              <div class="tl-top">
+                <span class="tl-type" style="color:#10b981;background:#10b98112;border-color:#10b98125">Sports</span>
+                <span class="tl-year">2018</span>
+              </div>
+              <h3 class="tl-title">Gold Medal — National Level Skating</h3>
+              <p class="tl-desc">Won a Gold Medal at the National Level Skating Championship, reflecting discipline, commitment, and athletic excellence.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════ CONTACT ═══════════════════════ -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-label">// 06. contact</p>
+          <h2 class="section-title gradient-text">Get In Touch</h2>
+          <div class="section-line"></div>
+          <p class="section-subtitle">Have a project, opportunity, or just want to connect? I'd love to hear from you.</p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-left reveal">
+            <div class="glass contact-info-card">
+              <p class="contact-bio">I'm currently <span style="color:#4ade80;font-weight:500">open to new opportunities</span> — internships, part-time roles, or freelance projects. Feel free to reach out and let's build something great together.</p>
+              <div class="contact-items">
+                <div class="contact-item">
+                  <div class="contact-item-icon">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#3b82f6" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                  </div>
+                  <div>
+                    <p class="ci-label">Email</p>
+                    <a href="mailto:23691A31G9@mits.ac.in" class="ci-value">23691A31G9@mits.ac.in</a>
+                  </div>
+                </div>
+                <div class="contact-item">
+                  <div class="contact-item-icon">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#3b82f6" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                  </div>
+                  <div>
+                    <p class="ci-label">LinkedIn</p>
+                    <a href="https://www.linkedin.com/in/shaik-sufiyan52" target="_blank" rel="noreferrer" class="ci-value">linkedin.com/in/shaik-sufiyan52</a>
+                  </div>
+                </div>
+                <div class="contact-item">
+                  <div class="contact-item-icon">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#3b82f6" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                  </div>
+                  <div>
+                    <p class="ci-label">Location</p>
+                    <p class="ci-value" style="cursor:default">Madanapalle, Andhra Pradesh, India</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="glass response-badge">
+              <div class="status-dot"></div>
+              <p>Usually responds within <strong style="color:#e2e8f0">24 hours</strong></p>
+            </div>
+          </div>
+
+          <div class="contact-right reveal reveal-delay-1">
+            <form class="glass contact-form" id="contact-form">
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label">Name</label>
+                  <input type="text" class="form-input" placeholder="Your name" required />
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Email</label>
+                  <input type="email" class="form-input" placeholder="your@email.com" required />
+                </div>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Subject</label>
+                <input type="text" class="form-input" placeholder="What's this about?" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label">Message</label>
+                <textarea class="form-input" rows="5" placeholder="Tell me about your project, opportunity, or question..." required></textarea>
+              </div>
+              <button type="submit" class="form-submit btn-primary" id="submit-btn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                Send Message
+              </button>
+            </form>
+            <div class="form-success glass" id="form-success" style="display:none">
+              <div class="success-icon">✅</div>
+              <h3>Message Sent!</h3>
+              <p>Thanks for reaching out. I'll get back to you soon.</p>
+              <button class="btn-outline" onclick="resetForm()">Send Another</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════ FOOTER ═══════════════════════ -->
+  <footer id="footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <a href="#home" class="nav-logo">
+          <span class="logo-icon">&#60;/&#62;</span>
+          <span class="logo-text">Shaik Sufiyaan</span>
+        </a>
+        <div class="footer-socials">
+          <a href="https://www.linkedin.com/in/shaik-sufiyan52" target="_blank" rel="noreferrer" aria-label="LinkedIn" class="social-icon">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="mailto:23691A31G9@mits.ac.in" aria-label="Email" class="social-icon">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </a>
+          <a href="#" aria-label="GitHub" class="social-icon">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+          </a>
+        </div>
+        <p class="footer-copy">© 2025 · Made with ❤️ by Sufiyaan</p>
+      </div>
+      <div class="footer-nav">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══════════════════════ PROJECT MODAL ═══════════════════════ -->
+  <div class="modal-overlay" id="modal-overlay" onclick="closeModal()">
+    <div class="modal-box glass" id="modal-box" onclick="event.stopPropagation()">
+      <button class="modal-close" onclick="closeModal()">✕</button>
+      <div class="modal-header">
+        <div class="modal-icon" id="modal-icon">🤖</div>
+        <div>
+          <h3 class="modal-title" id="modal-title"></h3>
+          <div class="modal-meta">
+            <span id="modal-duration"></span>
+            <span id="modal-team"></span>
+          </div>
+        </div>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
